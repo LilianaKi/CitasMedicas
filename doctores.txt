@@ -1,0 +1,6 @@
+D001|Jose Antonio|Rodriguez Meza|56784567|jose@gmail.com|987897656|Las flores nro 25|Medicina General
+D002|Maria|Perez Olarte|45678345|maria@gmail.com|923456789|Las gardenias 450|Cirugia General
+D003|Martin|Callupe Lope|34567893|martin@gmail.com|986578456|Av. ejercito 123|Pediatría
+D004|Zandra|Vega Matias|67345678|zandra@gmail.com|923456789|Las palmeras 123|Ginecología
+D005|Dennis|Raraz Solis|34567845|dennis@gmail.com|985678456|Las flores - Lima|Oftalmología
+D006|Cristina|Cajas Panez|78567845|cristina@gmail.com|945678945|Los alcanfores - Molina|Dermatología

@@ -1,0 +1,5 @@
+P001,Carlos,Rodriguez Salazar,56789567,carlos@gmail.com,Masculino,34,987654324,Av. Jaime Zubieta 756
+P002,Pedro,Campos Perez,67567895,pedro@gmail.com,Masculino,10,982345678,Av. girasoles 456
+P003,Maria,Atachagua Solozarno,45678765,maria@gmail.com,Femenino,34,978956789,Las Gardenias 345
+P004,Betty,Chavez Palacin,56743456,betty@gmail.com,Femenino,56,987654323,Las golondrinas - Ate
+P005,Marcos,Solar Palpan,45678934,marco@gmail.com,Femenino,7,956784567,Los alizos 123 - SJL

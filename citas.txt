@@ -1,0 +1,6 @@
+C004|Marcos Solar Palpan|Medicina General|Jose Antonio Rodriguez Meza|1752891578358|08:00|Consultal general|Pendiente
+C001|Pedro Campos Perez|Medicina General|Jose Antonio Rodriguez Meza|1752899186999|08:30|Síntomas agudos como fiebre, dolor (de garganta, cabeza, estómago, articulaciones), tos, dificultad para respirar.|Pendiente
+C002|Carlos Rodriguez Salazar|Ginecología|Zandra Vega Matias|1752899276686|08:00|Consulta para control prenatal o postparto|Atendida
+C003|Carlos Rodriguez Salazar|Medicina General|Jose Antonio Rodriguez Meza|1752899403299|09:30|Chequeos preventivos o controles de salud general|Atendida
+C005|Betty Chavez Palacin|Cirugia General|Maria Perez Olarte|1752891666518|08:30|XXXX|Pendiente
+C006|Carlos Rodriguez Salazar|Medicina General|Jose Antonio Rodriguez Meza|1752978163365|08:30|Consulta general|Pendiente

@@ -1,0 +1,8 @@
+E001|Medicina General
+E002|Cirugia General
+E003|Pediatría
+E004|Ginecología
+E005|Cardiología
+E006|Neumología
+E007|Oftalmología
+E008|Dermatología
